@@ -21,10 +21,8 @@ title:
   type: main
 - language: bg
   script: Cyrl
-  content: Решение (ЕС, Евратом) 2015/444 на Комисията
-    от 13 март 2015 година относно правилата за сигурност
-    за защита на класифицираната информация на
-    EC
+  content: Решение (ЕС, Евратом) 2015/444 на Комисията от 13 март 2015 година относно
+    правилата за сигурност за защита на класифицираната информация на EC
   type: main
 - language: cs
   script: Latn
@@ -38,10 +36,9 @@ title:
   type: main
 - language: el
   script: Grek
-  content: Απόφαση (ΕΚ, Ευρατόμ) 2015/444 της Επιτροπής,
-    της 13ης Μαρτίου 2015 , σχετικά με τους κανόνες
-    ασφαλείας για την προστασία των διαβαθμισμένων
-    πληροφοριών της ΕΕ
+  content: Απόφαση (ΕΚ, Ευρατόμ) 2015/444 της Επιτροπής, της 13ης Μαρτίου 2015 , σχετικά
+    με τους κανόνες ασφαλείας για την προστασία των διαβαθμισμένων πληροφοριών της
+    ΕΕ
   type: main
 - language: et
   script: Latn
@@ -60,8 +57,8 @@ title:
   type: main
 - language: hu
   script: Latn
-  content: A Bizottság (EU, Euratom) 2015/444 határozata ( 2015. március 13. )
-    az EU-minősített adatok védelmét szolgáló biztonsági szabályokról
+  content: A Bizottság (EU, Euratom) 2015/444 határozata ( 2015. március 13. ) az
+    EU-minősített adatok védelmét szolgáló biztonsági szabályokról
   type: main
 - language: it
   script: Latn
@@ -81,8 +78,7 @@ title:
 - language: mt
   script: Latn
   content: Deċiżjoni tal-Kummissjoni (UE, Euratom) 2015/444 tat- 13 ta' Marzu 2015
-    dwar ir-regoli tas-Sigurtà għall-protezzjoni ta' informazzjoni klassifikata
-    tal-UE
+    dwar ir-regoli tas-Sigurtà għall-protezzjoni ta' informazzjoni klassifikata tal-UE
   type: main
 - language: nl
   script: Latn
@@ -96,9 +92,9 @@ title:
   type: main
 - language: pt
   script: Latn
-  content: Decisão (UE, Euratom) 2015/444 da Comissão, de 13 de março de 2015 ,
-    relativa às regras de segurança aplicáveis à proteção das informações
-    classificadas da UE
+  content: Decisão (UE, Euratom) 2015/444 da Comissão, de 13 de março de 2015 , relativa
+    às regras de segurança aplicáveis à proteção das informações classificadas da
+    UE
   type: main
 - language: ro
   script: Latn
@@ -140,6 +136,8 @@ docidentifier:
 date:
 - type: issued
   at: '2015-03-13'
+- type: implemented
+  at: '2015-03-18'
 contributor:
 - role:
   - type: author
@@ -183,6 +181,9 @@ script:
 - Latn
 - Cyrl
 - Grek
+status:
+  stage:
+    content: in-force
 relation:
 - type: obsoletes
   bibitem:
