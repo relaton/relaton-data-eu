@@ -189,6 +189,8 @@ docidentifier:
 date:
 - type: issued
   at: '2026-10-08'
+- type: implemented
+  at: '2026-12-19'
 contributor:
 - role:
   - type: author
@@ -240,6 +242,15 @@ script:
 - Latn
 - Cyrl
 - Grek
+status:
+  stage:
+    content: in-force
+relation:
+- type: updates
+  bibitem:
+    docidentifier:
+    - content: CELEX 32019R1241
+      type: CELEX
 ext:
   doctype:
     content: regulation
