@@ -149,12 +149,12 @@ title:
   type: main
 source:
 - type: src
-  content: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2839
+  content: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2839
 docidentifier:
 - content: EU Regulation 2026/2839
   type: EU
   primary: true
-- content: CELEX 32026D2839
+- content: CELEX 32026R2839
   type: CELEX
 - content: http://data.europa.eu/eli/reg_impl/2026/2839/oj
   type: ELI
@@ -207,6 +207,9 @@ script:
 - Latn
 - Cyrl
 - Grek
+status:
+  stage:
+    content: in-force
 relation:
 - type: updates
   bibitem:
