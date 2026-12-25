@@ -17,9 +17,10 @@ Full crawl (`eu-cellar`):: every year from 1952 to this year, 247 pages for
   about 213,400 works. Each document has a title in every language of the
   act (up to 24), so a page is slow, and a run takes about 1.5 hours to more
   than 4 hours.
-Update run (`eu-cellar-updates`):: only the works CELLAR changed since one
-  day before the last finished run, 1 to about 12 pages, seconds to a few
-  minutes. It cannot see a work that CELLAR deleted, or a change outside the
+Update run (`eu-cellar-updates`):: only the works CELLAR changed since
+  seven days before the last finished run, 1 to about 12 pages, seconds to a
+  few minutes. The CELLAR replicas can be some days old, so a run reads these
+  days again. It cannot see a work that CELLAR deleted, or a change outside the
   work, so the full crawl still runs monthly.
 
 Both runs write `cellar-since.txt`, the start time of the run. The next update
@@ -73,9 +74,12 @@ the next run reads the same changes again.
 `crawler.rb` stages `cellar-since.txt` with `git add`, because the shared
 crawler workflow commits only `data/` and the index files.
 
-The daily `Crawler` workflow runs `crawler.rb` and commits the result. `Deploy`
-then publishes the Pages index. To start a full crawl by hand, run `Crawler`
-with the box `full` checked:
+The daily `Crawler` workflow runs `relaton-fetch eu` and commits the result. The
+https://github.com/relaton/relaton-fetch[relaton-fetch] gem calls the same
+fetcher as `crawler.rb`, with the same rule for a full crawl, and then builds the
+index again from `data/`. If the `Gemfile` does not have this gem, the workflow
+runs `crawler.rb`. `Deploy` then publishes the Pages index. To start a full crawl
+by hand, run `Crawler` with the box `full` checked:
 
 [source,sh]
 ----

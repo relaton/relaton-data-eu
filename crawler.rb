@@ -19,9 +19,9 @@
 # - Full crawl (`eu-cellar`): every year from 1952, 247 pages for about
 #   213,400 works, about 1.5 hours to more than 4 hours (each document has
 #   a title in every language of the act, up to 24).
-# - Update run (`eu-cellar-updates`): the works CELLAR changed since one day
-#   before the last finished run, 1 to about 12 pages. It cannot see a work
-#   CELLAR deleted, which is why the full crawl still runs monthly.
+# - Update run (`eu-cellar-updates`): the works CELLAR changed since seven
+#   days before the last finished run, 1 to about 12 pages. It cannot see a
+#   work CELLAR deleted, which is why the full crawl still runs monthly.
 #
 # Both write cellar-since.txt, the start time of the run. The next update run
 # reads from it, so the repo must commit it.
