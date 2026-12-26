@@ -22,6 +22,26 @@ RSpec.describe "check_data.rb" do
     expect(out).to include "OK"
   end
 
+  it "passes a title that starts with a quote, as the crawl writes it" do
+    File.write File.join(@dir, "eu-quote.yaml"), <<~'YAML'
+      ---
+      id: EURegulation7692014
+      schema_version: v1.5.6
+      type: standard
+      title:
+      - language: en
+        script: Latn
+        content: "\"Commission Regulation (EU) No 769/2014"
+        type: main
+      docidentifier:
+      - content: EU Regulation 769/2014
+        type: EU
+        primary: true
+    YAML
+    out, status = check
+    expect(status).to be_success, out
+  end
+
   it "passes an empty data directory" do
     out, status = check
     expect(status).to be_success, out
