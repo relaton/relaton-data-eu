@@ -99,6 +99,12 @@ RSpec.describe "crawler.rb" do
     expect_updates
   end
 
+  it "writes YAML with the writer that relaton-fetch and check_data.rb use" do
+    script = 'at_exit { puts Lutaml::Model::Config.yaml_adapter }; load "crawler.rb"'
+    out, = Open3.capture2e("bundle", "exec", "ruby", "-e", script, "all", chdir: ROOT)
+    expect(out).to include "Lutaml::Yaml::Adapter::StandardAdapter"
+  end
+
   it "stops on an unknown argument, before any fetch" do
     expect { run_crawler "all" }.to raise_error(SystemExit)
     expect(Relaton::Eu::DataFetcher).not_to have_received(:fetch)

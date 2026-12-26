@@ -27,6 +27,7 @@
 # reads from it, so the repo must commit it.
 
 require "fileutils"
+require "relaton"
 require "relaton/eu/data_fetcher"
 
 since_file = "cellar-since.txt"

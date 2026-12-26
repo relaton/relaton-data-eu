@@ -35,6 +35,11 @@ Data repo for `Relaton::Eu` (EU regulations, directives, decisions). See README.
 - `check_data.rb [GLOB]` round-trips YAML through `Relaton::Bib::Item`: EU
   items are plain `Bib::ItemData`, there is no `Relaton::Eu::Item`. Read files
   with `encoding: "UTF-8"`, or the string compare fails on non-ASCII.
+- `check_data.rb` and `crawler.rb` load all of `relaton` before `relaton/eu`.
+  `relaton` loads `lutaml/store`, which sets Psych as the YAML writer of the
+  process, and `relaton-fetch` does the same. With `relaton/eu` only, yeptris
+  is the writer. It quotes a title that starts with `"` in a different way,
+  so the round-trip fails. Do not remove `require "relaton"`.
 - A data file carries no `fetched`; `Bibliography#fetch_doc` sets it on read.
 - `.github/workflows/*.yml` are byte copies of relaton/support Cimas templates;
   `spec/workflows_spec.rb` pins that (skips when `../support` is absent).

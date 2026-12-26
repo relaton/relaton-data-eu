@@ -7,6 +7,7 @@
 #
 #   bundle exec ruby check_data.rb [GLOB]   # default: data/*.{yaml,yml}
 
+require "relaton"
 require "relaton/eu"
 
 path = ARGV.first || "data/*.{yaml,yml}"
