@@ -11,6 +11,11 @@ Data repo for `Relaton::Eu` (EU regulations, directives, decisions). See README.
 - Check index and Deploy build relaton from `relaton/relaton@main`. They also
   need a relaton/support `data-index/configs.yml` row and a `cimas.yml` entry
   (both handed off).
+- CI runs `bundle exec relaton-fetch eu [full|updates]`, not `crawler.rb`: the
+  shared crawler.yml selects it because the Gemfile has the `relaton-fetch`
+  gem. It calls the same `Relaton::Eu::DataFetcher`, then builds
+  `index-v2.yaml` again from `data/`. `crawler.rb` is the local entry point,
+  and the rollback: CI runs it again if the gem line is removed.
 - `crawler.rb [full|updates]`: no argument means full when
   `cellar-since.txt` is missing or on UTC day 1, else updates. So the
   standard daily cron gives a monthly full crawl and daily updates.
@@ -19,6 +24,10 @@ Data repo for `Relaton::Eu` (EU regulations, directives, decisions). See README.
     ~213,400 works, 1.5 h to 4+ h: titles in up to 24 languages).
   - updates: keeps the index, `fetch "eu-cellar-updates"` with no prune (the
     fetcher raises with prune). Fails without `cellar-since.txt`.
+  - CELLAR sends each request to one of some replicas, and a replica can be
+    days old. `CELLAR gave X of Y works` means that two replicas did not
+    agree, not that a work is bad. The fix is in relaton `Eu::Cellar` (retry)
+    and `Eu::DataFetcher::OVERLAP` (7 days), not here.
   - Both write `cellar-since.txt`; crawler.rb `git add`s it, because the
     shared crawler.yml commits only data/, index files and provenance.
   It writes `index-v2.yaml` only; the shared crawler.yml zips and commits.
