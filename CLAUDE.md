@@ -47,7 +47,8 @@ Data repo for `Relaton::Eu` (EU regulations, directives, decisions). See README.
   template plus a boolean `full` dispatch input that passes `full` as args.
   support's cimas.yml maps only check_data, crawler and keep-alive for now;
   deploy.yml and check-index.yml wait for the support mapping.
-- `spec/fixtures/data/eu-regulation-1227-2011.yaml` is a copy of the relaton
-  fixture `spec/eu/fixtures/data/` (DataFetcher output, relaton 3df82dcdd,
-  titles in 24 languages). Do not edit it by hand.
+- `spec/fixtures/data/eu-regulation-1227-2011.yaml` is a copy of
+  `data/eu-regulation-1227-2011.yaml` (titles in 24 languages). Do not edit it
+  by hand. If the YAML writer changes its line breaks, the round-trip spec
+  fails: copy the file from `data/` again after a full crawl.
 - Test: `bundle exec rake` (rspec). The specs never contact CELLAR.
