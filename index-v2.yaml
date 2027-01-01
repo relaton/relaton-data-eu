@@ -28180,11 +28180,6 @@
 - :id:
     _type: pubid:eu:decision
     number: '1075'
-    year: '2021'
-  :file: data/eu-decision-2021-1075.yaml
-- :id:
-    _type: pubid:eu:decision
-    number: '1075'
     year: '2023'
   :file: data/eu-decision-2023-1075.yaml
 - :id:
@@ -28198,6 +28193,11 @@
     year: '2025'
     subtype: impl
   :file: data/eu-regulation-2025-1075.yaml
+- :id:
+    _type: pubid:eu:decision
+    number: '1075'
+    year: '2021'
+  :file: data/eu-decision-2021-1075.yaml
 - :id:
     _type: pubid:eu:regulation
     number: '1076'
@@ -287090,6 +287090,12 @@
     subtype: impl
   :file: data/eu-regulation-2019-1927.yaml
 - :id:
+    _type: pubid:eu:directive
+    number: '1927'
+    year: '2021'
+    subtype: impl
+  :file: data/eu-directive-2021-1927.yaml
+- :id:
     _type: pubid:eu:regulation
     number: '1927'
     year: '2022'
@@ -287107,12 +287113,6 @@
     year: '2026'
     subtype: impl
   :file: data/eu-regulation-2026-1927.yaml
-- :id:
-    _type: pubid:eu:directive
-    number: '1927'
-    year: '2021'
-    subtype: impl
-  :file: data/eu-directive-2021-1927.yaml
 - :id:
     _type: pubid:eu:regulation
     number: '1928'
@@ -662876,6 +662876,12 @@
 - :id:
     _type: pubid:eu:regulation
     number: '404'
+    year: '2014'
+    subtype: del
+  :file: data/eu-regulation-404-2014.yaml
+- :id:
+    _type: pubid:eu:regulation
+    number: '404'
     year: '2015'
     subtype: impl
   :file: data/eu-regulation-2015-404.yaml
@@ -662942,12 +662948,6 @@
     year: '2026'
     subtype: impl
   :file: data/eu-regulation-2026-404.yaml
-- :id:
-    _type: pubid:eu:regulation
-    number: '404'
-    year: '2014'
-    subtype: del
-  :file: data/eu-regulation-404-2014.yaml
 - :id:
     _type: pubid:eu:regulation
     number: '4040'
@@ -723214,12 +723214,6 @@
 - :id:
     _type: pubid:eu:decision
     number: '512'
-    year: '2021'
-    subtype: impl
-  :file: data/eu-decision-2021-512.yaml
-- :id:
-    _type: pubid:eu:decision
-    number: '512'
     year: '2022'
   :file: data/eu-decision-2022-512.yaml
 - :id:
@@ -723239,6 +723233,12 @@
     number: '512'
     year: '2026'
   :file: data/eu-decision-2026-512.yaml
+- :id:
+    _type: pubid:eu:decision
+    number: '512'
+    year: '2021'
+    subtype: impl
+  :file: data/eu-decision-2021-512.yaml
 - :id:
     _type: pubid:eu:decision
     number: '513'
@@ -922519,12 +922519,6 @@
     subtype: impl
   :file: data/eu-regulation-943-2013.yaml
 - :id:
-    _type: pubid:eu:decision
-    number: '943'
-    year: '2014'
-    subtype: impl
-  :file: data/eu-decision-2014-943.yaml
-- :id:
     _type: pubid:eu:regulation
     number: '943'
     year: '2014'
@@ -922578,6 +922572,12 @@
     number: '943'
     year: '2025'
   :file: data/eu-decision-2025-943.yaml
+- :id:
+    _type: pubid:eu:decision
+    number: '943'
+    year: '2014'
+    subtype: impl
+  :file: data/eu-decision-2014-943.yaml
 - :id:
     _type: pubid:eu:regulation
     number: '944'
